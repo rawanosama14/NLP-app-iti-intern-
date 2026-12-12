@@ -5,20 +5,20 @@
 
 # 🚀 Course 5: NLP Applications & Capstone Project
 
-This repository contains instructional notebooks, hands-on lab projects, and an interactive Gradio web application covering end-to-end Natural Language Processing workflows[cite: 1].
+This repository contains instructional notebooks, hands-on lab projects, and an interactive Gradio web application covering end-to-end Natural Language Processing workflows.
 
 ---
 
 ## 📁 Repository Structure
 
 ```text
-├── 01_NLP_Workflows_and_Text_Classification.ipynb    # Lecture 1: End-to-End NLP & Classification[cite: 1]
-├── 02_Text_Summarization_and_Text_Generation.ipynb    # Lecture 2: Summarization & Generative AI[cite: 1]
-├── 03_Chatbot_Basics_and_Conversational_AI.ipynb      # Lecture 3: Conversational AI & UIs[cite: 1]
-├── 04_Lab_Student_Project_NLP_Application.ipynb       # Student Capstone Lab Project[cite: 1]
-├── app2.py                                            # Multi-tab Gradio Web Deployment App[cite: 1]
-├── requirements.txt                                   # Python dependencies[cite: 1]
-└── README.md                                          # Course guide & instructions[cite: 1]
+├── 01_NLP_Workflows_and_Text_Classification.ipynb    # Lecture 1: End-to-End NLP & Classification
+├── 02_Text_Summarization_and_Text_Generation.ipynb    # Lecture 2: Summarization & Generative AI
+├── 03_Chatbot_Basics_and_Conversational_AI.ipynb      # Lecture 3: Conversational AI & UIs
+├── 04_Lab_Student_Project_NLP_Application.ipynb       # Student Capstone Lab Project
+├── app2.py                                            # Multi-tab Gradio Web Deployment App
+├── requirements.txt                                   # Python dependencies
+└── README.md                                          # Course guide & instructions
 
 ```
 
@@ -52,4 +52,3 @@ python app2.py
 Open `http://127.0.0.1:7861` in your browser to interact with the multi-tab AI suite.
 
 ---
-
